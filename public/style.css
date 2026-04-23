@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1em 0;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+#search-section {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#categorySearch {
+    padding: 10px;
+    width: 80%;
+    max-width: 400px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#schedule-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.schedule-item {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.schedule-item.talk {
+    border-left: 5px solid #007bff;
+}
+
+.schedule-item.break {
+    border-left: 5px solid #ffc107;
+    background-color: #fffbe6;
+}
+
+.schedule-item h3 {
+    margin-top: 0;
+    color: #007bff;
+}
+
+.schedule-item p {
+    margin: 5px 0;
+}
+
+.schedule-item .time {
+    font-weight: bold;
+    color: #555;
+}
+
+.schedule-item .speakers {
+    font-style: italic;
+    color: #666;
+}
+
+.schedule-item .categories {
+    font-size: 0.9em;
+    color: #007bff;
+}
+
+.schedule-item .description {
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #333;
+    color: #fff;
+    font-size: 0.9em;
+}
